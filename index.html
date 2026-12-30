@@ -53,6 +53,10 @@ h2 em.s{font-size:1.08em;letter-spacing:-.03em}
 .btn-ghost:hover{background:rgba(255,255,255,.18)}
 .light .btn-ghost{background:rgba(0,0,0,.07);color:var(--ink)}
 .btn svg{width:18px;height:18px;flex:none}
+/* Reservix: zweite Zeile „Nur noch wenige Resttickets“ */
+.btn:has(> small){flex-direction:column;gap:2px;padding:9px 26px}
+.btn > span{display:inline-flex;align-items:center;gap:10px}
+.btn > small{font-size:11.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;line-height:1.2;opacity:.92}
 /* Eventim: ausverkauft – nicht anklickbar, großer Vermerk */
 .btn.sold{flex-direction:column;gap:1px;padding:9px 26px;cursor:default;user-select:none;border:2px solid var(--red-l);background:rgba(209,32,47,.14)}
 .btn.sold:hover{background:rgba(209,32,47,.14);transform:none}
@@ -453,11 +457,11 @@ footer a:hover{text-decoration:underline}
       </ul>
       <div class="cd reveal" id="cd" aria-label="Countdown bis zur Show"><div><b id="cdT">–</b><small>Tage</small></div><div><b id="cdH">–</b><small>Std.</small></div><div><b id="cdM">–</b><small>Min.</small></div><div><b id="cdS">–</b><small>Sek.</small></div><p><i></i>Der Vorverkauf läuft</p></div>
       <div class="cta tix-cta reveal">
-        <a class="btn btn-red" data-ticket="Reservix" href="https://www.reservix.de/tickets-opa-hans-lompes-frueher-war-alles-besser-in-bad-saulgau-stadtforum-bad-saulgau-am-20-2-2027/e2548883" target="_blank" rel="noopener">Tickets bei Reservix
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a class="btn btn-red" data-ticket="Reservix" href="https://www.reservix.de/tickets-opa-hans-lompes-frueher-war-alles-besser-in-bad-saulgau-stadtforum-bad-saulgau-am-20-2-2027/e2548883" target="_blank" rel="noopener"><span>Tickets bei Reservix
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><small>Nur noch wenige Resttickets</small></a>
         <span class="btn btn-ghost sold" aria-disabled="true"><s>Tickets bei Eventim</s><b>Ausverkauft</b></span>
       </div>
-      <p class="tix-note reveal">Freie Platzwahl. Bei Eventim ausverkauft – Tickets gibt es noch sicher über Reservix.</p>
+      <p class="tix-note reveal">Freie Platzwahl. Bei Eventim ausverkauft – bei Reservix gibt es noch wenige Resttickets.</p>
     </div>
     <div class="poster-wrap reveal">
       <a class="poster" data-tilt="14" data-ticket="Reservix (Plakat)" href="https://www.reservix.de/tickets-opa-hans-lompes-frueher-war-alles-besser-in-bad-saulgau-stadtforum-bad-saulgau-am-20-2-2027/e2548883" target="_blank" rel="noopener" aria-label="Tickets bei Reservix kaufen">
@@ -657,7 +661,7 @@ footer a:hover{text-decoration:underline}
     <p class="eyebrow"><i></i>Live · Sa., 20.02.2027 · 20 Uhr</p>
     <h3 id="tixT">Opa Hans <em class="s">live erleben</em></h3>
     <p>„Früher war alles besser“ im Stadtforum Bad Saulgau. <b id="tixTage"></b>Freie Platzwahl.</p>
-    <a class="btn btn-red" data-ticket="Reservix (Pop-up)" href="https://www.reservix.de/tickets-opa-hans-lompes-frueher-war-alles-besser-in-bad-saulgau-stadtforum-bad-saulgau-am-20-2-2027/e2548883" target="_blank" rel="noopener">Tickets bei Reservix <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    <a class="btn btn-red" data-ticket="Reservix (Pop-up)" href="https://www.reservix.de/tickets-opa-hans-lompes-frueher-war-alles-besser-in-bad-saulgau-stadtforum-bad-saulgau-am-20-2-2027/e2548883" target="_blank" rel="noopener"><span>Tickets bei Reservix <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><small>Nur noch wenige Resttickets</small></a>
     <span class="btn btn-ghost sold" aria-disabled="true"><s>Tickets bei Eventim</s><b>Ausverkauft</b></span>
     <button class="adv-later" id="tixLater">Später vielleicht</button>
   </div>
