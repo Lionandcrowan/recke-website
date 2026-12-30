@@ -53,6 +53,11 @@ h2 em.s{font-size:1.08em;letter-spacing:-.03em}
 .btn-ghost:hover{background:rgba(255,255,255,.18)}
 .light .btn-ghost{background:rgba(0,0,0,.07);color:var(--ink)}
 .btn svg{width:18px;height:18px;flex:none}
+/* Eventim: ausverkauft – nicht anklickbar, großer Vermerk */
+.btn.sold{flex-direction:column;gap:1px;padding:9px 26px;cursor:default;user-select:none;border:2px solid var(--red-l);background:rgba(209,32,47,.14)}
+.btn.sold:hover{background:rgba(209,32,47,.14);transform:none}
+.btn.sold s{font-size:12px;font-weight:500;opacity:.7;line-height:1.2}
+.btn.sold b{font-size:21px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;line-height:1.1;color:#fff}
 
 .reveal{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
 .reveal.in{opacity:1;transform:none}
@@ -450,10 +455,9 @@ footer a:hover{text-decoration:underline}
       <div class="cta tix-cta reveal">
         <a class="btn btn-red" data-ticket="Reservix" href="https://www.reservix.de/tickets-opa-hans-lompes-frueher-war-alles-besser-in-bad-saulgau-stadtforum-bad-saulgau-am-20-2-2027/e2548883" target="_blank" rel="noopener">Tickets bei Reservix
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-        <a class="btn btn-ghost" data-ticket="Eventim" href="https://www.eventim.de/event/opa-hans-lompes-frueher-war-alles-besser-stadtforum-bad-saulgau-21550862/?affiliate=GMD" target="_blank" rel="noopener">Tickets bei Eventim
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <span class="btn btn-ghost sold" aria-disabled="true"><s>Tickets bei Eventim</s><b>Ausverkauft</b></span>
       </div>
-      <p class="tix-note reveal">Freie Platzwahl. Der Kauf läuft sicher über Reservix oder Eventim.</p>
+      <p class="tix-note reveal">Freie Platzwahl. Bei Eventim ausverkauft – Tickets gibt es noch sicher über Reservix.</p>
     </div>
     <div class="poster-wrap reveal">
       <a class="poster" data-tilt="14" data-ticket="Reservix (Plakat)" href="https://www.reservix.de/tickets-opa-hans-lompes-frueher-war-alles-besser-in-bad-saulgau-stadtforum-bad-saulgau-am-20-2-2027/e2548883" target="_blank" rel="noopener" aria-label="Tickets bei Reservix kaufen">
@@ -654,7 +658,7 @@ footer a:hover{text-decoration:underline}
     <h3 id="tixT">Opa Hans <em class="s">live erleben</em></h3>
     <p>„Früher war alles besser“ im Stadtforum Bad Saulgau. <b id="tixTage"></b>Freie Platzwahl.</p>
     <a class="btn btn-red" data-ticket="Reservix (Pop-up)" href="https://www.reservix.de/tickets-opa-hans-lompes-frueher-war-alles-besser-in-bad-saulgau-stadtforum-bad-saulgau-am-20-2-2027/e2548883" target="_blank" rel="noopener">Tickets bei Reservix <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-    <a class="btn btn-ghost" data-ticket="Eventim (Pop-up)" href="https://www.eventim.de/event/opa-hans-lompes-frueher-war-alles-besser-stadtforum-bad-saulgau-21550862/?affiliate=GMD" target="_blank" rel="noopener">Tickets bei Eventim <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    <span class="btn btn-ghost sold" aria-disabled="true"><s>Tickets bei Eventim</s><b>Ausverkauft</b></span>
     <button class="adv-later" id="tixLater">Später vielleicht</button>
   </div>
 </div>
